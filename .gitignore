@@ -1,0 +1,11 @@
+.DS_Store
+.idea/
+
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+Rplots.pdf
+
+/DeliveryMan/
+/DeliveryMan_1.2.0.tar.gz
